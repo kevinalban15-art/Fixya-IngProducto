@@ -1,0 +1,618 @@
+Desarrolla una plataforma web moderna y profesional llamada FIXYA, una aplicación que conecta personas que necesitan ayuda en el hogar con trabajadores independientes, similar al funcionamiento de Uber o InDriver, pero enfocada en servicios para el hogar.
+
+La plataforma debe transmitir confianza, rapidez, seguridad y facilidad de uso, permitiendo que cualquier usuario encuentre al profesional ideal en pocos minutos.
+
+DISEÑO Y ESTÉTICA
+Diseño moderno, elegante y minimalista.
+Inspiración en Uber, Airbnb, Notion y Apple.
+Paleta de colores:
+Blanco (#FFFFFF)
+Negro (#111111)
+Azul principal (#2563EB)
+Verde para acciones positivas (#10B981)
+Gris claro (#F5F5F5)
+Mucho espacio en blanco.
+Bordes redondeados.
+Sombras suaves.
+Iconografía moderna.
+Tipografía Sans Serif (Inter, Poppins o Outfit).
+Animaciones suaves.
+Diseño totalmente responsive.
+HERO SECTION
+
+Pantalla inicial impactante.
+
+Debe incluir:
+
+Logo FIXYA.
+Menú superior fijo.
+Botones:
+Iniciar sesión
+Registrarse
+Gran título:
+
+"Encuentra al profesional perfecto para cualquier trabajo del hogar."
+
+Subtítulo:
+
+"Electricistas, fontaneros, pintores, carpinteros, técnicos y muchos más, disponibles cerca de ti."
+
+Buscador principal con:
+
+¿Qué servicio necesitas?
+Tu ubicación
+
+Botón grande:
+
+"Buscar profesionales"
+
+A la derecha una ilustración moderna mostrando personas trabajando en distintos oficios.
+
+Debajo mostrar estadísticas animadas:
+
++5,000 trabajadores registrados
++20,000 trabajos realizados
+4.9★ de calificación
+Atención en todo el país
+CATEGORÍAS DE SERVICIOS
+
+Mostrar un grid moderno con iconos grandes.
+
+Ejemplos:
+
+⚡ Electricista
+
+🚰 Fontanero
+
+🎨 Pintor
+
+🪚 Carpintero
+
+🧱 Albañil
+
+🧹 Limpieza
+
+🛠️ Reparaciones
+
+❄️ Aire acondicionado
+
+📺 Instalación de TV
+
+💻 Técnico de computadoras
+
+📷 Instalación de cámaras
+
+🚪 Cerrajería
+
+📦 Mudanzas
+
+🌳 Jardinería
+
+🪟 Vidriería
+
+🚗 Lavado de autos
+
+Al hacer clic en cualquiera debe abrir una página con todos los trabajadores relacionados a esa categoría.
+
+BÚSQUEDA DE PROFESIONALES
+
+Debe existir un buscador avanzado.
+
+Filtros:
+
+Categoría
+Ciudad
+Distrito
+Precio
+Calificación
+Experiencia
+Disponible ahora
+Trabajador verificado
+
+Resultados tipo tarjetas.
+
+Cada trabajador debe mostrar:
+
+Foto
+Nombre
+Especialidad
+Calificación
+Número de reseñas
+Precio desde
+Tiempo de experiencia
+Distancia
+Estado (Disponible/Ocupado)
+
+Botones:
+
+Ver perfil
+
+Enviar mensaje
+
+Solicitar servicio
+
+PERFIL DEL TRABAJADOR
+
+Cada trabajador tendrá una página propia.
+
+Debe mostrar:
+
+Foto profesional
+
+Nombre
+
+Especialidad
+
+Descripción
+
+Años de experiencia
+
+Servicios que ofrece
+
+Ubicación
+
+Idiomas
+
+Horario
+
+Precio promedio
+
+Certificaciones
+
+Trabajos realizados
+
+Calificación general
+
+Número de clientes
+
+Galería de imágenes de trabajos realizados
+
+Video de presentación (opcional)
+
+Botón:
+
+Solicitar servicio
+
+Botón:
+
+Enviar mensaje
+
+Botón:
+
+Guardar en favoritos
+
+REGISTRO DE USUARIO
+
+Formulario independiente.
+
+Debe solicitar:
+
+Nombre
+
+Apellido
+
+Correo
+
+Teléfono
+
+Contraseña
+
+Confirmar contraseña
+
+Ubicación
+
+Aceptación de términos y condiciones
+
+Botón:
+
+Crear cuenta
+
+Una vez registrado podrá:
+
+Buscar trabajadores
+
+Solicitar servicios
+
+Guardar favoritos
+
+Dejar reseñas
+
+Calificar trabajadores
+
+Ver historial
+
+Administrar su perfil
+
+REGISTRO DE TRABAJADOR
+
+Formulario completamente independiente.
+
+Debe solicitar:
+
+Nombre completo
+
+Correo
+
+Teléfono
+
+Contraseña
+
+Especialidad
+
+Subespecialidad
+
+Experiencia
+
+Descripción profesional
+
+Ciudad
+
+Distrito
+
+Horario disponible
+
+Precio referencial
+
+Foto de perfil
+
+Fotos de trabajos
+
+Documento de identidad
+
+Antecedentes (opcional)
+
+Certificaciones
+
+Métodos de pago
+
+Cuenta bancaria
+
+Y una solicitud de verificación donde un administrador apruebe el perfil antes de aparecer públicamente.
+
+PANEL DEL USUARIO
+
+Dashboard moderno.
+
+Opciones:
+
+Inicio
+
+Buscar profesionales
+
+Solicitudes
+
+Mensajes
+
+Favoritos
+
+Reseñas
+
+Perfil
+
+Configuración
+
+Historial
+
+PANEL DEL TRABAJADOR
+
+Dashboard exclusivo.
+
+Debe mostrar:
+
+Servicios solicitados
+
+Solicitudes pendientes
+
+Servicios en proceso
+
+Servicios completados
+
+Ganancias
+
+Calendario
+
+Clientes
+
+Mensajes
+
+Reseñas
+
+Perfil
+
+Configuración
+
+Estadísticas
+
+RESEÑAS
+
+Sección completa de opiniones.
+
+Cada reseña debe incluir:
+
+Foto del usuario
+
+Nombre
+
+Fecha
+
+Calificación con estrellas
+
+Comentario
+
+Servicio contratado
+
+Posibilidad de responder la reseña (solo trabajador)
+
+Ordenar por:
+
+Más recientes
+
+Mejor calificadas
+
+Peor calificadas
+
+CHAT EN TIEMPO REAL
+
+Sistema de mensajería similar a WhatsApp.
+
+Funciones:
+
+Enviar mensajes
+
+Enviar imágenes
+
+Enviar ubicación
+
+Estado "Escribiendo..."
+
+Leído
+
+Notificaciones
+
+Historial de conversaciones
+
+Botón flotante de chat
+
+CHATBOT IA
+
+Botón flotante siempre visible.
+
+Debe responder preguntas como:
+
+¿Cómo contratar?
+
+¿Cómo registrarme?
+
+¿Cómo pagar?
+
+¿Cómo dejar una reseña?
+
+¿Cómo contactar soporte?
+
+Debe tener respuestas automáticas.
+
+Si no encuentra respuesta:
+
+"Contactar con un asesor"
+
+PREGUNTAS FRECUENTES
+
+Sección tipo acordeón.
+
+Ejemplos:
+
+¿Cómo funciona FIXYA?
+
+¿Cómo contratar un trabajador?
+
+¿Cómo convertirse en trabajador?
+
+¿Cómo se realizan los pagos?
+
+¿Qué sucede si no estoy conforme?
+
+¿Es seguro?
+
+¿Cómo funcionan las reseñas?
+
+¿Cómo recuperar mi contraseña?
+
+¿CÓMO FUNCIONA?
+
+Proceso en cuatro pasos.
+
+1
+
+Busca el servicio.
+
+2
+
+Compara profesionales.
+
+3
+
+Agenda el trabajo.
+
+4
+
+Califica la experiencia.
+
+Cada paso con ilustraciones modernas.
+
+BENEFICIOS
+
+Para usuarios:
+
+Encontrar profesionales rápidamente.
+
+Comparar precios.
+
+Ver reseñas reales.
+
+Seguridad.
+
+Atención rápida.
+
+Para trabajadores:
+
+Conseguir más clientes.
+
+Administrar solicitudes.
+
+Mejor reputación.
+
+Más ingresos.
+
+TESTIMONIOS
+
+Carrusel moderno.
+
+Cada tarjeta debe mostrar:
+
+Foto
+
+Nombre
+
+Ciudad
+
+Comentario
+
+★★★★★
+
+REDES SOCIALES
+
+Mostrar iconos modernos de:
+
+Facebook
+
+Instagram
+
+TikTok
+
+LinkedIn
+
+YouTube
+
+WhatsApp
+
+Cada uno con animaciones al hacer hover.
+
+CONTACTO
+
+Formulario:
+
+Nombre
+
+Correo
+
+Asunto
+
+Mensaje
+
+Botón:
+
+Enviar
+
+También mostrar:
+
+Correo
+
+WhatsApp
+
+Teléfono
+
+Dirección
+
+Mapa integrado
+
+Horario de atención
+
+FOOTER
+
+Debe incluir:
+
+Logo FIXYA
+
+Descripción corta
+
+Enlaces rápidos
+
+Servicios
+
+Empresa
+
+Preguntas frecuentes
+
+Políticas
+
+Términos y condiciones
+
+Privacidad
+
+Redes sociales
+
+Copyright dinámico.
+
+PANEL ADMINISTRADOR
+
+Crear un panel exclusivo para administradores.
+
+Debe permitir:
+
+Administrar usuarios
+
+Administrar trabajadores
+
+Aceptar o rechazar solicitudes de registro
+
+Eliminar cuentas
+
+Gestionar reseñas
+
+Gestionar categorías
+
+Administrar preguntas frecuentes
+
+Responder consultas
+
+Visualizar estadísticas
+
+Ingresos
+
+Servicios realizados
+
+Usuarios registrados
+
+Trabajadores activos
+
+CARACTERÍSTICAS TÉCNICAS
+Single Page Application (SPA) con navegación fluida.
+Barra de navegación fija (sticky).
+Animaciones suaves al hacer scroll (fade, slide, zoom).
+Carga diferida (lazy loading) de imágenes.
+Buscador inteligente con autocompletado.
+Filtros dinámicos sin recargar la página.
+Modo oscuro con interruptor.
+Notificaciones en tiempo real.
+Diseño responsive para móvil, tablet y escritorio.
+Botón flotante de WhatsApp.
+Chatbot disponible en todas las páginas.
+Sistema de autenticación con roles (Usuario, Trabajador y Administrador).
+Sistema de calificaciones de 1 a 5 estrellas.
+Panel de estadísticas para trabajadores y administradores.
+Validaciones completas en todos los formularios.
+Transiciones suaves entre secciones.
+Optimización SEO.
+Accesibilidad (WCAG).
+Excelente rendimiento (Google Lighthouse superior a 90).
+OPTIMIZACIÓN MOBILE
+Menú hamburguesa animado.
+Buscador optimizado.
+Tarjetas de trabajadores en una columna.
+Botones grandes (mínimo 48x48 px).
+Chat de pantalla completa.
+Formulario adaptado para móviles.
+Navegación táctil intuitiva.
+EXPERIENCIA DE USUARIO
+
+El sitio debe transmitir confianza desde el primer momento. Todo el recorrido debe ser intuitivo, moderno y profesional. Los usuarios deben poder encontrar un trabajador en menos de tres clics, mientras que los trabajadores deben registrarse y gestionar sus servicios fácilmente. La plataforma debe reflejar innovación, seguridad y eficiencia, posicionando a FIXYA como la mejor alternativa para contratar servicios del hogar de forma rápida y confiable.

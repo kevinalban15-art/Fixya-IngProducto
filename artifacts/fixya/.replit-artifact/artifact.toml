@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "FIXYA"
+version = "1.0.0"
+id = "artifacts/fixya"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22561
+
+[services.development]
+run = "pnpm --filter @workspace/fixya run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/fixya", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/fixya/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22561"
+BASE_PATH = "/"
